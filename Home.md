@@ -10,3 +10,10 @@ Please notice that only the first page intorduce the basic logic of the scripts.
 [1. Natural Language Sentiment Analysis](https://github.com/DannyLin-0713/googleNL_API/wiki/1.-Natural-Language-Sentiment-Analysis-Script-(google-cloud-API))
 <br>
 Introduce the basic logic of the whole script then show the application
+<br>
+<br>
+[2. Natural Language Sentiment Analysis in Per-Sentence](https://github.com/DannyLin-0713/googleNL_API/wiki/2.-Natural-Language-Per-Sentence-Sentiment-Analysis-Script-(google-cloud-API))
+<br>
+Upgraded version of Natural Language Sentiment Analysis, demonstrate the emotion score of each sentences.
+<br>
+Introduction the logic-change of the script (almost on Demonstration) and show the application
