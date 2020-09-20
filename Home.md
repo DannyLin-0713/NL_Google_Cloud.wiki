@@ -17,3 +17,8 @@ Introduce the basic logic of the whole script then show the application
 Upgraded version of Natural Language Sentiment Analysis, demonstrate the emotion score of each sentences.
 <br>
 Introduction the logic-change of the script (almost on Demonstration) and show the application
+<br>
+<br>
+[3. Natural Language Entity Analysis](https://github.com/DannyLin-0713/googleNL_API/wiki/3.-Natural-Language-Entity-Analysis-Script-(google-cloud-API))
+<br>
+Inroduce the script about taking out the vital-words in the document then analyze the importance of these words in the document
