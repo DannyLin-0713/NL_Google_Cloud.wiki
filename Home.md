@@ -22,3 +22,8 @@ Introduction the logic-change of the script (almost on Demonstration) and show t
 [3. Natural Language Entity Analysis](https://github.com/DannyLin-0713/googleNL_API/wiki/3.-Natural-Language-Entity-Analysis-Script-(google-cloud-API))
 <br>
 Inroduce the script about taking out the vital-words in the document then analyze the importance of these words in the document
+<br>
+<br>
+[4. Natural Language Entity_Sentiment Analysis](https://github.com/DannyLin-0713/NL_Google_Cloud/wiki/4.-Natural-Language-Entity_Sentiment-Analysis-Script-(google-cloud-API))
+<br>
+Combine the entity and emotion analysis. Demonstrate the type, importance and emotion of the words picked out from the selected document
